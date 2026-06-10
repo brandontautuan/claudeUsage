@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+APP_ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
+PROJECT_ROOT="$(cd "$APP_ROOT/.." && pwd)"
+cd "$PROJECT_ROOT"
+exec /usr/bin/python3 "$PROJECT_ROOT/app.py" --desktop
